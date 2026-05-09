@@ -1,0 +1,14 @@
+# Credentials and sensitive tokens
+credentials/
+token.json
+credentials.json
+
+*.env
+.vscode/
+# Python environment and cache
+.venv/
+__pycache__/
+*.pyc
+
+# OS specific files
+.DS_Store
